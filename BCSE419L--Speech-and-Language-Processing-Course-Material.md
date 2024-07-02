@@ -33,5 +33,35 @@ http://introtodeeplearning.com/
 
 # Books
 
+[Jurafsky_2nd_edition.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/11994895/Jurafsky_2nd_edition.pdf)
+
+[Jurafsky_3rd_edition.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/11994896/Jurafsky_3rd_edition.pdf)
+
+[Joseph Mariani - Language and Speech Processing-Wiley-ISTE (2009).pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/11995691/Joseph.Mariani.-.Language.and.Speech.Processing-Wiley-ISTE.2009.pdf)
+
+[Uday Kamath, John Liu, James Whitaker - Deep Learning for NLP and Speech Recognition-Springer International Publishing (2019).pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/11995692/Uday.Kamath.John.Liu.James.Whitaker.-.Deep.Learning.for.NLP.and.Speech.Recognition-Springer.International.Publishing.2019.pdf)
+
+[Handbook-of-nlp.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12170588/Handbook-of-nlp.pdf)
+
+
+#  Syllabus
+
+[B.Tech.CSE-AI-ML-2023-24_111-116.pdf](https://github.com/user-attachments/files/16067188/B.Tech.CSE-AI-ML-2023-24_111-116.pdf)
+
+
+# CAT-1 & CAT-2 Portions
+
+
+
+
+# Course Plan
+
+
+
+
+# Other Material links
+
+
+
 
 
