@@ -30,6 +30,7 @@ https://www.cs.cornell.edu/courses/cs4740/2022fa/schedule.html
 
 http://introtodeeplearning.com/
 
+https://courses.grainger.illinois.edu/CS447/sp2023/
 
 # Books
 
