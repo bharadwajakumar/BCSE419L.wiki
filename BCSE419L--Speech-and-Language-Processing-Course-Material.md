@@ -57,6 +57,7 @@ http://introtodeeplearning.com/
 # Course Plan
 
 
+[BCSE419L_SNLP_Course_plan.pdf](https://github.com/user-attachments/files/16191485/BCSE419L_SNLP_Course_plan.pdf)
 
 
 # Other Material links
