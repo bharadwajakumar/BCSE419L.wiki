@@ -60,13 +60,6 @@ OLD Question Paper
 
 
 
-https://schemantra.com/blog/2023/07/28/semantic-roles/
-
-https://vijinimallawaarachchi.com/2017/05/09/porter-stemming-algorithm/
-
-
-
-
 
 # Course Plan
 
@@ -74,9 +67,12 @@ https://vijinimallawaarachchi.com/2017/05/09/porter-stemming-algorithm/
 [BCSE419L_SNLP_Course_plan.pdf](https://github.com/user-attachments/files/16191485/BCSE419L_SNLP_Course_plan.pdf)
 
 
-# Other Material links
+#  Material links
 
 
+https://schemantra.com/blog/2023/07/28/semantic-roles/
+
+https://vijinimallawaarachchi.com/2017/05/09/porter-stemming-algorithm/
 
 
 
