@@ -82,5 +82,5 @@ https://schemantra.com/blog/2023/07/28/semantic-roles/
 
 https://vijinimallawaarachchi.com/2017/05/09/porter-stemming-algorithm/
 
-
+https://www.shiksha.com/online-courses/articles/pos-tagging-in-nlp/
 
