@@ -70,6 +70,14 @@ OLD Question Paper
 #  Material links
 
 
+[NLP_handout_1.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12225624/NLP_handout_1.pdf)
+
+[nlp-book_knm.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12225626/nlp-book_knm.pdf)
+
+[sentence_boundary_segmentation_model.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12225589/sentence_boundary_segmentation_model.pdf)
+
+[corpora-analysis.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12246216/corpora-analysis.pdf)
+
 https://schemantra.com/blog/2023/07/28/semantic-roles/
 
 https://vijinimallawaarachchi.com/2017/05/09/porter-stemming-algorithm/
