@@ -87,3 +87,6 @@ https://iq.opengenus.org/porter-stemmer/
 https://www.shiksha.com/online-courses/articles/pos-tagging-in-nlp/
 
 https://www.qualtrics.com/en-au/experience-management/research/topic-modelling/?rid=ip&prevsite=en&newsite=au&geo=IN&geomatch=au
+
+https://medium.com/@rayanimran307/comparing-text-preprocessing-techniques-one-hot-encoding-bag-of-words-tf-idf-and-word2vec-for-5850c0c117f1
+
