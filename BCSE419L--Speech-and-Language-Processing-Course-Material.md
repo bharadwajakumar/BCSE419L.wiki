@@ -91,3 +91,8 @@ https://www.qualtrics.com/en-au/experience-management/research/topic-modelling/?
 https://medium.com/@rayanimran307/comparing-text-preprocessing-techniques-one-hot-encoding-bag-of-words-tf-idf-and-word2vec-for-5850c0c117f1
 
 https://www.analyticsvidhya.com/blog/2021/06/part-5-step-by-step-guide-to-master-nlp-text-vectorization-approaches/
+
+
+https://nanonets.com/blog/topic-modeling-with-lsa-plsa-lda-lda2vec/
+
+
