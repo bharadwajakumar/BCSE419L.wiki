@@ -96,3 +96,32 @@ https://www.analyticsvidhya.com/blog/2021/06/part-5-step-by-step-guide-to-master
 https://nanonets.com/blog/topic-modeling-with-lsa-plsa-lda-lda2vec/
 
 
+https://blog.echen.me/2012/01/03/introduction-to-conditional-random-fields/
+
+https://towardsdatascience.com/conditional-random-fields-explained-e5b8256da776
+
+[wordembedding-2.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12404445/wordembedding-2.pdf)
+
+[wordembedding-1.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12404446/wordembedding-1.pdf)
+
+[Bayes_classifier.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12545401/Bayes_classifier.pdf)
+
+https://towardsdatascience.com/understanding-encoder-decoder-sequence-to-sequence-model-679e04af4346
+
+https://www.kaggle.com/code/rahulagg/sentiment-analysis-using-rnn
+
+https://towardsdatascience.com/neural-machine-translation-15ecf6b0b
+
+https://www.scaler.com/topics/deep-learning/attention-mechanism-deep-learning/
+
+https://medium.com/analytics-vidhya/question-answering-system-with-bert-ebe1130f8def
+
+https://360digitmg.com/blog/bert-variants-and-their-differences
+
+https://towardsdatascience.com/transformers-141e32e69591
+
+[22_select.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12877417/22_select.pdf)
+
+https://www.ling.upenn.edu/~beatrice/syntax-textbook/box-thematic.html
+
+https://www.scaler.com/topics/nlp/fine-tuning-bert/
