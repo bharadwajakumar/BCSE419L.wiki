@@ -125,3 +125,10 @@ https://towardsdatascience.com/transformers-141e32e69591
 https://www.ling.upenn.edu/~beatrice/syntax-textbook/box-thematic.html
 
 https://www.scaler.com/topics/nlp/fine-tuning-bert/
+
+https://www.datacamp.com/tutorial/how-transformers-work
+
+https://huggingface.co/learn/nlp-course/en/chapter1/1
+
+
+https://speechprocessingbook.aalto.fi/index.html
