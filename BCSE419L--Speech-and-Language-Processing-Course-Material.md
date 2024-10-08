@@ -132,3 +132,5 @@ https://huggingface.co/learn/nlp-course/en/chapter1/1
 
 
 https://speechprocessingbook.aalto.fi/index.html
+
+https://medium.com/@ongzhixuan/frequency-analysis-of-audio-signals-with-fourier-transform-f89ac113a2b4
