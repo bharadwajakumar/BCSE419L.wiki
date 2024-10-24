@@ -134,3 +134,12 @@ https://huggingface.co/learn/nlp-course/en/chapter1/1
 https://speechprocessingbook.aalto.fi/index.html
 
 https://medium.com/@ongzhixuan/frequency-analysis-of-audio-signals-with-fourier-transform-f89ac113a2b4
+
+
+https://jonathan-hui.medium.com/speech-recognition-gmm-hmm-8bb5eff8b196
+
+
+https://medium.com/@diego-rios/speech-emotion-recognition-with-convolutional-neural-network-ae5406a1c0f7
+
+
+[CNN_ASLPTrans2-14.pdf](https://github.com/user-attachments/files/17501633/CNN_ASLPTrans2-14.pdf)
