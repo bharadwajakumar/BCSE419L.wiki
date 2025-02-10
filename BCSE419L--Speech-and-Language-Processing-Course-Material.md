@@ -150,5 +150,6 @@ Max Flow/Min Cut  https://www.youtube.com/watch?v=oHy3ddI9X3o&t=1315s
 
 [CNN_ASLPTrans2-14.pdf](https://github.com/user-attachments/files/17501633/CNN_ASLPTrans2-14.pdf)
 
+https://www.youtube.com/watch?v=wQG-sdtmhVQ
 
 https://www.youtube.com/watch?v=FROJUMk9P3Y&t=92s
