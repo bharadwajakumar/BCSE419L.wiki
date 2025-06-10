@@ -1,5 +1,7 @@
 # Other Universities Course Materials links 
 
+https://www.cse.iitd.ac.in/~mausam/courses/col772/spring2023/
+
 https://cs224d.stanford.edu/lectures/
 
 https://www.cc.gatech.edu/classes/AY2020/cs7650_spring/
