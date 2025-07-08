@@ -146,10 +146,6 @@ https://medium.com/@diego-rios/speech-emotion-recognition-with-convolutional-neu
 
 https://www.baeldung.com/cs/graph-based-segmentation
 
-https://datascientest.com/en/spectral-clustering-definition-operation-use
-
-Max Flow/Min Cut  https://www.youtube.com/watch?v=oHy3ddI9X3o&t=1315s
-
 [CNN_ASLPTrans2-14.pdf](https://github.com/user-attachments/files/17501633/CNN_ASLPTrans2-14.pdf)
 
 https://www.youtube.com/watch?v=wQG-sdtmhVQ
