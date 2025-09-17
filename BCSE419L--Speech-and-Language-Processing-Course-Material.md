@@ -151,3 +151,10 @@ https://www.baeldung.com/cs/graph-based-segmentation
 https://www.youtube.com/watch?v=wQG-sdtmhVQ
 
 https://www.youtube.com/watch?v=FROJUMk9P3Y&t=92s
+
+
+https://rishabh71510.medium.com/understanding-lexrank-text-summarization-algorithm-fb2c5415e0b6
+
+https://medium.com/nlplanet/two-minutes-nlp-four-different-approaches-to-text-summarization-5a0ce9c06c74
+
+https://turbolab.in/types-of-text-summarization-extractive-and-abstractive-summarization-basics/
